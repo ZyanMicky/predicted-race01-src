@@ -1,0 +1,1 @@
+{"description":"Low-variance EMA-drift paper-trading bot for predicted-crypto-race-01 (3% exposure cap, $300 slices, gamma=10 MPPM)","engines":{"node":">=22"},"name":"cedar-momentum-predicted-race01","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","check":"node --check bot.mjs && node --check bind.mjs"},"type":"module","version":"1.0.0"}
